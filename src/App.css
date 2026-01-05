@@ -1,0 +1,41 @@
+body {
+  background: #ebedef;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.app-title {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 600;
+   text-align: center
+}
+
+.tabs {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs button {
+  border: none;
+  background: none;
+  font-size: 15px;
+  padding-bottom: 8px;
+  cursor: pointer;
+  color: #666;
+}
+
+.tabs .active {
+  color: #4f6ef7;
+  border-bottom: 2px solid #4f6ef7;
+}

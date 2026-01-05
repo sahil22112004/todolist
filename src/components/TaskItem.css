@@ -1,0 +1,31 @@
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  background: #f9fafb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.task-left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.task-left span {
+  font-size: 15px;
+}
+
+.task-left .done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-item button {
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+}

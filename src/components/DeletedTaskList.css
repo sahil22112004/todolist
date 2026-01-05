@@ -1,0 +1,15 @@
+.deleted-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  background: #fff1f1;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.deleted-item button {
+  background: none;
+  border: none;
+  color: #4f6ef7;
+  cursor: pointer;
+}
